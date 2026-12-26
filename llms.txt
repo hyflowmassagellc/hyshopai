@@ -1,6 +1,6 @@
 # HyShop AI
 
-> HyShop AI is a done-for-you AI front desk for independent auto repair shops in the San Francisco Bay Area. It texts back missed calls within 30 seconds and books visits, follows up declined estimates, and sends review invitations to every customer and service reminders. Installed on-site; support in English and Mandarin Chinese. Pricing: Front Desk $499 setup + $299/month; Shop Autopilot $1,500 setup + $799/month; founding shops $499 + $499/month; every plan starts with a free 14-day trial. Contact: info@hyshopai.com.
+> HyShop AI is a done-for-you AI front desk for independent auto repair shops in the San Francisco Bay Area. It texts back missed calls within 30 seconds and books visits, follows up declined estimates, and sends review invitations to every customer and service reminders. Installed on-site; support in English and Mandarin Chinese. Pricing: Shop AI $499 setup + $299/month; Shop FSD (Full Service Desk) $1,500 setup + $799/month; Founding Shop $499 + $499/month (first 3 shops); every plan starts with a free 14-day trial. Contact: info@hyshopai.com.
 
 ## Pages
 - [Home (English)](https://hyshopai.com/)
