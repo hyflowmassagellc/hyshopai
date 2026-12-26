@@ -161,3 +161,6 @@ html[lang^=zh] .hero h1{font-size:clamp(40px,4.8vw,66px);line-height:1.15}
 .team p{color:#B8C2CD;margin:0;font-size:16px}
 @media (max-width:1000px){.team{grid-template-columns:1fr}}
 @media (max-width:640px){.team article{grid-template-columns:1fr}.team img{width:100%;height:auto;aspect-ratio:1}}
+.trialbar{margin-top:48px;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;background:#fff;border:1px solid #0E8F5E;border-radius:20px;padding:20px 26px;font-size:17px;color:#1F2937}
+.trialbar b{color:#0E8F5E}
+.trialbar+.prices{margin-top:22px}
