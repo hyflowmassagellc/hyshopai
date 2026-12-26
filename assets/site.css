@@ -154,3 +154,10 @@ html[lang^=zh] .hero h1{font-size:clamp(40px,4.8vw,66px);line-height:1.15}
 .out .mid{font-family:"Space Grotesk",sans-serif;font-size:28px;font-weight:600;margin-bottom:22px}
 .out .mid span{color:var(--sig)}
 @media (max-width:1000px){.calc{grid-template-columns:1fr}}
+.team{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:50px}
+.team article{display:grid;grid-template-columns:180px 1fr;gap:26px;align-items:start;background:var(--panel);border:1px solid var(--line);border-radius:24px;padding:28px}
+.team img{width:180px;height:180px;object-fit:cover;border-radius:18px;border:1px solid rgba(52,227,160,.35)}
+.team h3{font-size:26px}.team .role{color:var(--sig);font-size:14px;font-weight:600;letter-spacing:.04em;margin:6px 0 12px}
+.team p{color:#B8C2CD;margin:0;font-size:16px}
+@media (max-width:1000px){.team{grid-template-columns:1fr}}
+@media (max-width:640px){.team article{grid-template-columns:1fr}.team img{width:100%;height:auto;aspect-ratio:1}}
