@@ -143,3 +143,14 @@ footer a{color:var(--muted);text-decoration:none;margin-left:20px}footer a:hover
 .links a.btn-sig{color:#04140D}.links a.btn-sig:hover{color:#04140D}
 .hero h1{font-size:clamp(44px,5.6vw,76px)}
 html[lang^=zh] .hero h1{font-size:clamp(40px,4.8vw,66px);line-height:1.15}
+.calc{display:grid;grid-template-columns:1.1fr .9fr;gap:24px;margin-top:48px}
+.sliders{background:var(--panel);border:1px solid var(--line);border-radius:24px;padding:34px}
+.sliders label{display:flex;justify-content:space-between;color:#C3CCD6;font-size:16px;margin:0 0 10px}
+.sliders label b{color:var(--text);font-family:"Space Grotesk",sans-serif;font-size:20px}
+.sliders input[type=range]{width:100%;margin:0 0 30px;accent-color:#34E3A0;padding:0;background:none;border:0}
+.out{border-radius:24px;padding:34px;border:1px solid rgba(52,227,160,.4);background:linear-gradient(160deg,rgba(52,227,160,.16),rgba(52,227,160,.03));display:flex;flex-direction:column;gap:6px}
+.out small{color:var(--muted);font-size:14px}
+.out .big{font-family:"Space Grotesk",sans-serif;font-size:60px;font-weight:700;color:var(--amber);line-height:1.05;margin-bottom:14px}
+.out .mid{font-family:"Space Grotesk",sans-serif;font-size:28px;font-weight:600;margin-bottom:22px}
+.out .mid span{color:var(--sig)}
+@media (max-width:1000px){.calc{grid-template-columns:1fr}}
