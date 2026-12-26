@@ -5,4 +5,6 @@
 ## Pages
 - [Home (English)](https://hyshopai.com/)
 - [Home (Chinese)](https://hyshopai.com/zh.html)
+- [About: mission, values and the meaning of the name](https://hyshopai.com/about.html)
 - [Privacy policy](https://hyshopai.com/privacy.html)
+- [Terms of service and SMS terms](https://hyshopai.com/terms.html)

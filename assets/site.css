@@ -164,3 +164,24 @@ html[lang^=zh] .hero h1{font-size:clamp(40px,4.8vw,66px);line-height:1.15}
 .trialbar{margin-top:48px;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;background:#fff;border:1px solid #0E8F5E;border-radius:20px;padding:20px 26px;font-size:17px;color:#1F2937}
 .trialbar b{color:#0E8F5E}
 .trialbar+.prices{margin-top:22px}
+.links a[aria-current="page"]{color:var(--text)}
+.word{font-family:"Space Grotesk",sans-serif;font-weight:700;font-size:clamp(60px,10vw,140px);line-height:1;margin:34px 0 10px;letter-spacing:-.03em}
+.word b{background:linear-gradient(90deg,#34E3A0,#9CF5D0);-webkit-background-clip:text;background-clip:text;color:transparent}
+.word i{font-style:normal;color:var(--amber)}
+.nm3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:40px}
+.nm3 article{background:var(--panel);border:1px solid var(--line);border-radius:24px;padding:34px 30px;position:relative;overflow:hidden}
+.nm3 article:after{content:"";position:absolute;left:30px;right:30px;top:0;height:2px;background:linear-gradient(90deg,#16B97C,#9CF5D0)}
+.nm3 .nm-l{font-family:"Space Grotesk",sans-serif;font-size:54px;font-weight:700;color:var(--sig);line-height:1}
+.nm3 article:nth-child(3) .nm-l{color:var(--amber)}
+.nm3 p{color:#C3CCD6;margin:18px 0 0;font-size:16.5px}.nm3 p b{color:var(--text)}
+.nmline{margin-top:34px;font-size:22px;color:#C3CCD6;max-width:900px}.nmline b{color:var(--text)}
+.mv{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:26px}
+.mv div{background:#fff;border:1px solid #E5E1D8;border-radius:24px;padding:38px 34px}
+.mv h3{font-size:30px;color:#0E8F5E}.mv p{font-size:21px;color:#1F2937;margin:14px 0 0;line-height:1.55}
+.vals{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:46px}
+.val{border:1px solid var(--line);border-radius:22px;padding:28px 24px;background:rgba(255,255,255,.025)}
+.val span{font-family:"Space Grotesk",sans-serif;color:var(--sig);font-weight:700;font-size:15px}
+.val b{display:block;font-size:19px;margin:12px 0 8px}.val p{margin:0;color:var(--muted);font-size:15px}
+@media (max-width:1100px){.links a[href$="#faq"]{display:none}}
+@media (max-width:1000px){.nm3,.mv{grid-template-columns:1fr}.vals{grid-template-columns:1fr 1fr}}
+@media (max-width:640px){.vals{grid-template-columns:1fr}}
